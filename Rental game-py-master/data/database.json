@@ -1,0 +1,141 @@
+{
+    "games": [
+        {
+            "type": "digital",
+            "title": "FIFA 24",
+            "daily_rate": 3.0,
+            "available": true
+        },
+        {
+            "type": "physical",
+            "title": "Spider-Man",
+            "daily_rate": 4.0,
+            "available": true
+        },
+        {
+            "type": "physical",
+            "title": "The Last of Us",
+            "daily_rate": 4.5,
+            "available": true
+        },
+        {
+            "type": "digital",
+            "title": "Horizon Zero Dawn",
+            "daily_rate": 3.5,
+            "available": true
+        },
+        {
+            "type": "physical",
+            "title": "God of War",
+            "daily_rate": 5.0,
+            "available": true
+        },
+        {
+            "type": "digital",
+            "title": "Resident Evil 4",
+            "daily_rate": 3.0,
+            "available": true
+        },
+        {
+            "type": "physical",
+            "title": "Red Dead Redemption 2",
+            "daily_rate": 4.5,
+            "available": true
+        },
+        {
+            "type": "digital",
+            "title": "Cyberpunk 2077",
+            "daily_rate": 3.5,
+            "available": true
+        },
+        {
+            "type": "physical",
+            "title": "Elden Ring",
+            "daily_rate": 5.0,
+            "available": true
+        },
+        {
+            "type": "digital",
+            "title": "Assassin’s Creed Valhalla",
+            "daily_rate": 3.0,
+            "available": true
+        },
+        {
+            "type": "digital",
+            "title": "Ghost of tsushima",
+            "daily_rate": 5.9,
+            "available": true
+        },
+        {
+            "type": "digital",
+            "title": "Fortinite",
+            "daily_rate": 2.0,
+            "available": true
+        },
+        {
+            "type": "digital",
+            "title": "Subway",
+            "daily_rate": 1.0,
+            "available": true
+        }
+    ],
+    "customers": [
+        {
+            "customer_id": "1111",
+            "name": "brown",
+            "password": "1111"
+        },
+        {
+            "customer_id": "5",
+            "name": "g",
+            "password": "5"
+        },
+        {
+            "customer_id": "2",
+            "name": "d",
+            "password": "2"
+        }
+    ],
+    "rentals": [
+        {
+            "game_title": "FIFA 24",
+            "customer_id": "1111",
+            "days": 1,
+            "rent_date": "2026-02-01T08:41:53.036102",
+            "expected_return_date": "2026-02-02T08:41:53.036102",
+            "actual_return_date": "2026-02-01T08:42:19.279090"
+        },
+        {
+            "game_title": "God of War",
+            "customer_id": "1111",
+            "days": 1,
+            "rent_date": "2026-02-01T08:52:32.304426",
+            "expected_return_date": "2026-02-02T08:52:32.304426",
+            "actual_return_date": "2026-02-01T08:57:09.543788"
+        },
+        {
+            "game_title": "FIFA 24",
+            "customer_id": "5",
+            "days": 1,
+            "rent_date": "2026-02-01T08:55:13.847132",
+            "expected_return_date": "2026-02-02T08:55:13.847132",
+            "actual_return_date": "2026-02-01T08:56:22.250440"
+        },
+        {
+            "game_title": "God of War",
+            "customer_id": "2",
+            "days": 1,
+            "rent_date": "2026-02-02T12:19:45.565171",
+            "expected_return_date": "2026-02-03T12:19:45.565171",
+            "actual_return_date": "2026-02-02T12:20:08.545587"
+        },
+        {
+            "game_title": "God of War",
+            "customer_id": "2",
+            "days": 1,
+            "rent_date": "2026-02-02T18:22:13.131175",
+            "expected_return_date": "2026-02-03T18:22:13.131175",
+            "actual_return_date": "2026-02-02T18:22:39.457346"
+        }
+    ]
+}
